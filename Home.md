@@ -3,7 +3,7 @@ Welcome to the home-doctor!
 
 ### API 
 
-### Domain
+### Domain & Entitiy
 
 ### DB Design
 
