@@ -80,13 +80,14 @@
 |_id|INTEGER|(PK,AI)||
 |item_code|VARCHAR||
 |medicine_name|VARCHAR(50)|(PK)||
-|effect|TEXT|||
-|save_method|VARCHAR(255)|||
-|valid_date|VARCHAR(255)|||
-|dosage|VARCHAR(255)|||
-|bad_effect|TEXT|||
-|image|LONGBLOB|||
-|precautions|TEXT|||
+|effect|TEXT||효과 효능|
+|save_method|VARCHAR(255)||저장방법|
+|valid_date|VARCHAR(255)||유효기간|
+|dosage|VARCHAR(255)||복용방법|
+|bad_effect|TEXT||부작용|
+|image|LONGBLOB||약품 이미지|
+|precautions|TEXT||주의사항|
+|combination_ban|TEXT||병용금기 목록(JSON)
 
 - **NN: NOT NULL**
 - **PK: PRIMARY KEY**
