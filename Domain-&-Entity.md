@@ -55,7 +55,7 @@
 
 ![DB Design](https://user-images.githubusercontent.com/47904523/75402930-8231ae00-5949-11ea-9ab1-ff0f5aa26099.png)
 
-![자세한 DB Design 링크](https://github.com/DSC-SCH/home-doctor/wiki/DB-Design)
+[자세한 DB Design 링크](https://github.com/DSC-SCH/home-doctor/wiki/DB-Design)
 
 회원, 연동, 연결 코드 관계
 
