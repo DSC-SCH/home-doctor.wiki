@@ -1,4 +1,5 @@
-![db](https://user-images.githubusercontent.com/47904523/75401170-9a52fe80-5944-11ea-8963-d5c0d2442c6b.png)
+![DB Design](https://user-images.githubusercontent.com/47904523/75402930-8231ae00-5949-11ea-9ab1-ff0f5aa26099.png)
+
 
 ## DataBase Design
 
