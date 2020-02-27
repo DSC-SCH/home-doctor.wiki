@@ -1,5 +1,4 @@
-![db](https://user-images.githubusercontent.com/47904523/75349562-61853c00-58e8-11ea-9b60-42b4131278cb.png)
-
+![db](https://user-images.githubusercontent.com/47904523/75401170-9a52fe80-5944-11ea-8963-d5c0d2442c6b.png)
 
 ## DataBase Design
 
@@ -11,9 +10,24 @@
 |_id|INTEGER|(PK,AI)||
 |user_name|VARCHAR(20)|||
 |birthday|CHAR(10)||0000-00-00|
+|email|VARCHAR(255)||hong@xxxx.com|
+|kakao_id|VARCHAR(100)||Social Login|
+|google_id|VARCHAR(100)||Social Login|
+|facebook_id|VARCHAR(100)||Social Login|
+|naver_id|VARCHAR(100)||Social Login|
+|join_date|DATE|||
+|sns_type|Interger||0-kakao, 1-facebook ..|
 |gender|INTEGER(1)||1(M)/2(F)|
 |phone_num|VARCHAR(15)|||
-|care_list|TEXT|||
+
+<h3>CARE</h3>
+
+| Column Name | Type | Option | description |
+|-|-|-|-|
+|_id|INTEGER|(PK,AI)||
+|user_id|INTEGER|(FK->USER_TB$_id)||
+|label_title|VARCHAR(16)|(NN)||
+|label_color|CHAR(7)|(NN)|#000000|
 
 <h3>LABEL</h3>
 
