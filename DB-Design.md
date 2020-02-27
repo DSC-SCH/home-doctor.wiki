@@ -25,35 +25,68 @@
 | Column Name | Type | Option | description |
 |-|-|-|-|
 |_id|INTEGER|(PK,AI)||
-|user_id|INTEGER|(FK->USER_TB$_id)||
-|label_title|VARCHAR(16)|(NN)||
-|label_color|CHAR(7)|(NN)|#000000|
+|user_id|INTEGER|(FK->USER$_id)|Many-To-One|
+|care_user|INTEGER|(FK->USER&_id)|Many-To-Many|
+|create_at|DATE|(NN)||
+
+
+<h3>CONNECT_CODE</h3>
+
+| Column Name | Type | Option | description |
+|-|-|-|-|
+|_id|INTEGER|(PK,AI)||
+|user_id|INTEGER|(FK->USER_TB$_id)|One-To-One|
+|code|VARCHAR(45)|(NN)||
+|life|int|(NN)|코드 유효시간|
+
+<h3>ALARM</h3>
+
+| Column Name | Type | Option | description |
+|-|-|-|-|
+|_id|INTEGER|(PK,AI)||
+|alarm_title|VARCHAR(64)|||
+|alarm_content|VARCHAR(512)|||
+|alarm_user|INTEGER|(FK->USER_TB$_id)|Many-To-One|
+|alarm_label|INTEGER|(FK->LABEL_TB$_id)|One-To-One|
+|alarm_start_df|CHAR(10)|(NN)|Alarm 시작 시간(0000-00-00)|
+|alarm_end_dt|CHAR(10)|(NN)|Alarm 마감 시간(0000-00-00)|
+|alarm_times|VARCHAR(128)|(NN)|["09:00",...]|
+|alarm_repeats|VARCHAR(32)|(NN)|[1,...,7]|
+|alarm_enabled|INTEGER(1)|(NN)|0/1|
 
 <h3>LABEL</h3>
 
 | Column Name | Type | Option | description |
 |-|-|-|-|
-|_id|INTEGER|(PK,AI)||
-|label_user|INTEGER|(FK->USER_TB$_id)||
-|label_title|VARCHAR(16)|(NN)||
-|label_color|CHAR(7)|(NN)|#000000|
+|_id|INTEGER|(PK,AI)|One-To-One|
+|label_user|INTEGER|(FK->USER$_id)|Many-To-One|
+|label_title|VARCHAR(10)|||
+|label_color|CHAR(7)|(NN)||
 
-<h3>PRESCRIPTION</h3>
+<h3>PRESCRIPTION_IMAGE</h3>
 
 | Column Name | Type | Option | description |
 |-|-|-|-|
 |_id|INTEGER|(PK,AI)||
-|pre_title|VARCHAR(64)|||
-|pre_content|VARCHAR(512)|||
-|pre_image|LONGBLOB|||
-|pre_user|INTEGER|(FK->USER_TB$_id)||
-|pre_label|INTEGER|(FK->LABEL_TB$_id)||
-|alarm_title|VARCHAR(64)|(NN)||
-|alarm_start_dt|CHAR(10)|(NN)|0000-00-00|
-|alarm_end_dt|CHAR(10)|(NN)|0000-00-00|
-|alarm_times|VARCHAR(128)|(NN)|["09:00",...]|
-|alarm_repeats|VARCHAR(32)|(NN)|[1,...,7]|
-|alarm_enabled|INTEGER(1)|(NN)|0/1|
+|img_user|INTEGER|(FK->USER$_id|Many-To-One|
+|image|LONGBLOB|(NN)||
+|CREATED_AT|DATE|(NN)||
+
+
+<h3>medecine</h3>
+
+| Column Name | Type | Option | description |
+|-|-|-|-|
+|_id|INTEGER|(PK,AI)||
+|item_code|VARCHAR||
+|medicine_name|VARCHAR(50)|(PK)||
+|effect|TEXT|||
+|save_method|VARCHAR(255)|||
+|valid_date|VARCHAR(255)|||
+|dosage|VARCHAR(255)|||
+|bad_effect|TEXT|||
+|image|LONGBLOB|||
+|precautions|TEXT|||
 
 - **NN: NOT NULL**
 - **PK: PRIMARY KEY**
