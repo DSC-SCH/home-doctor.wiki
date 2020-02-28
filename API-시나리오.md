@@ -1,13 +1,7 @@
-Ref - https://github.com/ToyCalendar/ToyCalendar_Server/wiki/API-시나리오
-
-Ref - [https://github.com/ToyCalendar/ToyCalendar_Server/wiki/API-시나리오](https://github.com/ToyCalendar/ToyCalendar_Server/wiki/API-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
-
 ## 회원가입 / 로그인
 
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/eef2b827-01d2-43b1-ad72-477471c277c8/_2020-02-28__11.37.19.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/eef2b827-01d2-43b1-ad72-477471c277c8/_2020-02-28__11.37.19.png)
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/89e65162-569e-4ff2-9146-17f1421c0a8c/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/89e65162-569e-4ff2-9146-17f1421c0a8c/Untitled.png)
+<img width="681" alt="스크린샷 2020-02-28 오후 1 15 27" src="https://user-images.githubusercontent.com/47904523/75509947-a31eff80-5a2c-11ea-9598-3487ff7a51a0.png">
 
 1. 회원가입 API (POST)
 
@@ -54,15 +48,12 @@ Ref - [https://github.com/ToyCalendar/ToyCalendar_Server/wiki/API-시나리오](
 
 ## 약 알람 API (CRUD)
 
----
-
 3. 약 알람 등록(+처방전) API (POST)
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8bd0e60d-eda8-44e3-9b3d-ad662dd77547/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8bd0e60d-eda8-44e3-9b3d-ad662dd77547/Untitled.png)
+<img width="670" alt="스크린샷 2020-02-28 오후 1 18 03" src="https://user-images.githubusercontent.com/47904523/75509985-c5b11880-5a2c-11ea-928c-a50f0d025cfc.png">
 
 약 알람 등록
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4a155619-d6c9-4d1b-8b56-53fb5e97bab6/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4a155619-d6c9-4d1b-8b56-53fb5e97bab6/Untitled.png)
 
     회원 / 비회원이 섭취중인 약에 대한 알람 기능을 추가하기 위해 알람 설정 정보를 저장
     저장 완료하면 해당 알람의 대한 리스트된 화면이 리턴
@@ -76,11 +67,9 @@ Ref - [https://github.com/ToyCalendar/ToyCalendar_Server/wiki/API-시나리오](
     	Code(Success / Error)
     	설정된 알람 정보 리스트
 
-처방전 등록
+처방전 등록  
+<img width="665" alt="스크린샷 2020-02-28 오후 1 18 47" src="https://user-images.githubusercontent.com/47904523/75510035-e37e7d80-5a2c-11ea-988f-ca43bf44a55c.png">
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1bf9c7ea-b8c7-4b13-a1c5-9a05f037ea31/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1bf9c7ea-b8c7-4b13-a1c5-9a05f037ea31/Untitled.png)
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/83c44066-941d-4f03-a4ca-07bc04eab214/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/83c44066-941d-4f03-a4ca-07bc04eab214/Untitled.png)
 
     섭취 약에 대한 처방전 사진을 등록
     
@@ -95,11 +84,11 @@ Ref - [https://github.com/ToyCalendar/ToyCalendar_Server/wiki/API-시나리오](
 
 4. 약 알람 & 복용 내용(+처방전) 정보 (GET)
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b7224210-1eaa-4edc-9bbf-e18b641d30e0/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b7224210-1eaa-4edc-9bbf-e18b641d30e0/Untitled.png)
+<img width="616" alt="스크린샷 2020-02-28 오후 1 19 38" src="https://user-images.githubusercontent.com/47904523/75510070-ff821f00-5a2c-11ea-906a-beaa535302e8.png">
 
 알람 리스트
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fe61130d-5e0b-4c6a-9b2e-e94557de4d8e/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fe61130d-5e0b-4c6a-9b2e-e94557de4d8e/Untitled.png)
+
 
     앱 접속 & 로그인시 해당 사용자의 현재 섭취중인 약 알람 정보들에 대한 리스트 API를 받음.
     
@@ -134,11 +123,11 @@ Ref - [https://github.com/ToyCalendar/ToyCalendar_Server/wiki/API-시나리오](
 
 5, 6. 약 알람 수정 / 삭제 API (UPDATE / DELETE) 
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b9f48495-7d81-42ff-b62a-0e92d4c74eba/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b9f48495-7d81-42ff-b62a-0e92d4c74eba/Untitled.png)
+<img width="623" alt="스크린샷 2020-02-28 오후 1 20 10" src="https://user-images.githubusercontent.com/47904523/75510081-0f016800-5a2d-11ea-9131-4d9b02e5443a.png">
 
 알람 수정
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d6f1766d-91c7-4a7d-8846-78e613414716/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d6f1766d-91c7-4a7d-8846-78e613414716/Untitled.png)
+
 
     설정된 알람의 정보를 수정(업데이트) 할 수 있다.
     
@@ -165,113 +154,101 @@ Ref - [https://github.com/ToyCalendar/ToyCalendar_Server/wiki/API-시나리오](
 
 ## 회원 정보 수정 / 삭제
 
----
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6d26aace-7b2f-43df-b000-0ff52c123fc9/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6d26aace-7b2f-43df-b000-0ff52c123fc9/Untitled.png)
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ecb28d61-bccb-4a20-a1ca-01a99545d8dd/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ecb28d61-bccb-4a20-a1ca-01a99545d8dd/Untitled.png)
+<img width="660" alt="스크린샷 2020-02-28 오후 1 20 44" src="https://user-images.githubusercontent.com/47904523/75510099-22acce80-5a2d-11ea-8847-215bc9669e00.png">
 
 7. 회원 정보 수정 API(UPDATE)
 
-    사용자는 자신의 비밀번호를 수정할 수 있다. 
+        사용자는 자신의 비밀번호를 수정할 수 있다. 
     
-    Request
-        Key (고유ID)
-        SNS 종류
-        수정된 정보
+        Request
+            Key (고유ID)
+            SNS 종류
+            수정된 정보
     
-    Response
-        Code
+        Response
+            Code
 
 8. 회원 탈퇴 API (DELETE)
 
-    사용자는 자신의 계정를 제거할 수 있다.
+        사용자는 자신의 계정를 제거할 수 있다.
     
-    Request
-        Key (고유ID)
-        SNS 종류 (소셜 로그인시)
+        Request
+            Key (고유ID)
+            SNS 종류 (소셜 로그인시)
     
-    Response
-    	Code
+        Response
+            Code
 
 ## 케어 연동 및 코드 생성
 
----
+<img width="663" alt="스크린샷 2020-02-28 오후 1 21 15" src="https://user-images.githubusercontent.com/47904523/75510115-36583500-5a2d-11ea-8e65-690e1a4d8a72.png">
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2b172eb0-7205-4103-a71e-9cae13828edd/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2b172eb0-7205-4103-a71e-9cae13828edd/Untitled.png)
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/dae4cddc-8a71-443e-b2bd-84d2c790fd67/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/dae4cddc-8a71-443e-b2bd-84d2c790fd67/Untitled.png)
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a97fc07c-88bc-4453-a278-41f432d643aa/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a97fc07c-88bc-4453-a278-41f432d643aa/Untitled.png)
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/dc12adc1-4cbb-4705-bf02-dcc98e2b48a7/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/dc12adc1-4cbb-4705-bf02-dcc98e2b48a7/Untitled.png)
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/522e0456-1c6d-4b1c-9928-bbc11defb6b8/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/522e0456-1c6d-4b1c-9928-bbc11defb6b8/Untitled.png)
 
 9. 코드 생성 API (POST)
 
-    케어할 유저와 연동을 위한 코드를 만들 수 있다.
+        케어할 유저와 연동을 위한 코드를 만들 수 있다.
     
-    Request
-        Key (고유ID)
-        SNS 종류 (소셜 로그인시)
+        Request
+            Key (고유ID)
+            SNS 종류 (소셜 로그인시)
     
-    Response
-    	생성된 코드
+        Response
+    	    생성된 코드
 
 10. 케어 연동
 
-    연동 코드를 통해 케어할 유저와 연동할 수 있다.
+        연동 코드를 통해 케어할 유저와 연동할 수 있다.
     
-    Request
-       Key (고유ID)
-       SNS 종류 (소셜 로그인시)
-       연동 코드
+        Request
+           Key (고유ID)
+           SNS. 종류 (소셜 로그인시)
+           연동 코드
     
-    Response
-       Code
+        Response
+           Code
 
 11. 연동 목록 조회
 
-    연동된 사용자들의 목록을 조회한다.
-    (케어 중인 유저 / 나를 케어하고 있는 유저)
+        연동된 사용자들의 목록을 조회한다.
+        (케어 중인 유저 / 나를 케어하고 있는 유저)
+      
+        Request
+           Key (고유ID)
+           SNS 종류 (소셜 로그인시)
+           연동된 유저 목록
     
-    Request
-       Key (고유ID)
-       SNS 종류 (소셜 로그인시)
-       연동된 유저 목록
-    
-    Response
-       Code
+        Response
+           Code
 
 12. 연동 해제
 
-     연동된 유저와 연동을 해제할 수 있다.
+        연동된 유저와 연동을 해제할 수 있다.
     
-    Request
-       Key (고유ID)
-       SNS 종류 (소셜 로그인시)
+        Request
+            Key (고유ID)
+            SNS. 종류 (소셜 로그인시)
     
-    Response
-    	Code
+        Response
+            Code
     
 
 ## 약 정보 검색
 
----
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a426d431-73e2-44c4-9b8d-ddfb71a3bb4b/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a426d431-73e2-44c4-9b8d-ddfb71a3bb4b/Untitled.png)
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/340987aa-449b-4ca1-a208-d3557867d6ac/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/340987aa-449b-4ca1-a208-d3557867d6ac/Untitled.png)
+<img width="647" alt="스크린샷 2020-02-28 오후 1 21 45" src="https://user-images.githubusercontent.com/47904523/75510135-496b0500-5a2d-11ea-8019-854178f5bedc.png">
 
 13. 약 정보 조회 API (GET)
 
-     원하는 정보에 대한 키워드 / 약 이름 입력시 해당 검색 결과에 대한 리스트가 나온다.
+         원하는 정보에 대한 키워드 / 약 이름 입력시 해당 검색 결과에 대한 리스트가 나온다.
     
-     Request
-         Key (고유ID)
-         SNS 종류 (소셜 로그인시)
-         키워드 / 약 이름 정보
-     Response
-     	 Code
-      	 입력된 정보에 대한 약 정보 리스트
+         Request
+             Key (고유ID)
+             SNS. 종류 (소셜 로그인시)
+             키워드 / 약 이름 정보
+         Response
+             Code
+      	     입력된 정보에 대한 약 정보 리스트
+
+
+
+
+[참고 링크](https://github.com/ToyCalendar/ToyCalendar_Server/wiki/API-시나리오)
