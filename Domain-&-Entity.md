@@ -75,7 +75,8 @@
 
 ---
 
-![image](https://user-images.githubusercontent.com/47904523/76721102-3755ca00-6782-11ea-9cb9-06585ac85964.png)
+![DB](https://user-images.githubusercontent.com/47904523/77041874-008be800-69fe-11ea-9f0a-bf1741517bbc.png)
+
 
 [자세한 DB Design 링크](https://github.com/DSC-SCH/home-doctor/wiki/DB-Design)
 
